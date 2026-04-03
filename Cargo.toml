@@ -101,3 +101,11 @@ debug = false
 debug-assertions = false
 strip = "debuginfo"
 incremental = false
+
+[patch.crates-io]
+datafusion = { path = "/workspace/datafusion/datafusion/core" }
+datafusion-proto = { path = "/workspace/datafusion/datafusion/proto" }
+datafusion-proto-common = { path = "/workspace/datafusion/datafusion/proto-common" }
+datafusion-cli = { path = "/workspace/datafusion/datafusion-cli" }
+datafusion-spark = { path = "/workspace/datafusion/datafusion/spark" }
+datafusion-substrait = { path = "/workspace/datafusion/datafusion/substrait" }
